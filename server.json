@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.getcoherence/mcp",
+  "description": "Coherence MCP — chat with your CRM's AI agent from Claude, Cursor, and Cline.",
+  "repository": {
+    "url": "https://github.com/getcoherence/mcp-server",
+    "source": "github"
+  },
+  "version": "0.2.2",
+  "websiteUrl": "https://getcoherence.io",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@coherenceos/mcp-server",
+      "version": "0.2.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "COHERENCE_API_TOKEN",
+          "description": "API key from your Coherence workspace (Settings → API Keys). Starts with sk_live_.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "COHERENCE_API_URL",
+          "description": "API base URL. Defaults to https://api.getcoherence.io/v1.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string",
+          "default": "https://api.getcoherence.io/v1"
+        }
+      ]
+    }
+  ]
+}

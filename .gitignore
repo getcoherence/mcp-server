@@ -1,0 +1,11 @@
+dist/
+node_modules/
+
+# mcp-publisher DNS-auth keys — keep private, never commit
+key.pem
+*.pem
+
+# mcp-publisher CLI binary (downloaded locally, not part of the package)
+mcp-publisher
+mcp-publisher.exe
+mcp-publisher.tar.gz

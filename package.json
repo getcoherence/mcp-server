@@ -1,0 +1,58 @@
+{
+  "name": "@coherenceos/mcp-server",
+  "version": "0.2.2",
+  "mcpName": "io.getcoherence/mcp",
+  "type": "module",
+  "description": "MCP server exposing the Coherence platform (CRM records, collab docs, AI agents) as tools for Claude Desktop, Cursor, Cline, and other MCP-compatible clients.",
+  "license": "MIT",
+  "author": "Coherence (https://getcoherence.io)",
+  "homepage": "https://getcoherence.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getcoherence/mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getcoherence/mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "cursor",
+    "cline",
+    "ai",
+    "crm",
+    "coherence"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "coherence-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "5.4.5"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
