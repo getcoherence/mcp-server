@@ -6,13 +6,13 @@
     "url": "https://github.com/getcoherence/mcp-server",
     "source": "github"
   },
-  "version": "0.2.2",
-  "websiteUrl": "https://getcoherence.io",
+  "version": "0.2.3",
+  "websiteUrl": "https://getcoherence.io/mcp",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@coherenceos/mcp-server",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "transport": {
         "type": "stdio"
       },

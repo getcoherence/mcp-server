@@ -82,5 +82,7 @@ Approval gates (sendEmail, postToSocial, etc.) are enforced inside the Coherence
 ## Links
 
 - Coherence: <https://getcoherence.io>
+- MCP landing page: <https://getcoherence.io/mcp>
+- Docs & quickstart: <https://getcoherence.io/docs/mcp/quickstart>
 - API docs (OpenAPI): <https://api.getcoherence.io/v1/openapi.json>
 - Issues: <https://github.com/getcoherence/mcp-server/issues>

@@ -1,12 +1,12 @@
 {
   "name": "@coherenceos/mcp-server",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "mcpName": "io.getcoherence/mcp",
   "type": "module",
   "description": "MCP server exposing the Coherence platform (CRM records, collab docs, AI agents) as tools for Claude Desktop, Cursor, Cline, and other MCP-compatible clients.",
   "license": "MIT",
   "author": "Coherence (https://getcoherence.io)",
-  "homepage": "https://getcoherence.io",
+  "homepage": "https://getcoherence.io/mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/getcoherence/mcp-server.git"
